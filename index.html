@@ -1,0 +1,327 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description" content="3WM project page.">
+  <meta name="keywords" content="3WM">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3WM</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans%7CNoto+Sans%7CCastoro" rel="stylesheet">
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <link rel="icon" href="./static/images/favicon.svg">
+</head>
+<body> -->
+<DOCTYPE html>
+  <html>
+
+  <head>
+    <meta charset="utf-8">
+    <meta name="description"
+      content="3WM project page.">
+    <meta name="keywords" content="3WM">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3WM</title>
+
+    <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+    <link rel="stylesheet" href="./static/css/bulma.min.css">
+    <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link rel="stylesheet" href="./static/css/index.css">
+    <link rel="icon" href="./static/images/favicon.svg">
+
+    <style>
+      /* Mobile responsive fixes */
+      html, body { overflow-x: hidden; max-width: 100vw; }
+      img { max-width: 100%; height: auto; }
+      @media (max-width: 768px) {
+        .publication-title.is-1 {
+          font-size: 1.75rem !important;
+          line-height: 1.2;
+        }
+        .publication-authors { font-size: 0.95rem !important; }
+        .container { padding-left: 1rem; padding-right: 1rem; }
+        .columns { margin-left: 0 !important; margin-right: 0 !important; }
+        .column { padding-left: 0.5rem !important; padding-right: 0.5rem !important; }
+        .hero-body { padding-left: 1rem; padding-right: 1rem; }
+      }
+    </style>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script defer src="./static/js/fontawesome.all.min.js"></script>
+    <script src="./static/js/bulma-carousel.min.js"></script>
+    <script src="./static/js/bulma-slider.min.js"></script>
+    <script src="./static/js/index.js"></script>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+  </head>
+
+  <body>
+
+
+<section class="hero">
+  <div class="hero-body" style="padding-bottom: 0.5rem">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">Unified 3D Scene Understanding Through Physical World Modeling</h1>
+
+          <div class="publication-authors is-size-5">
+            <span class="author-block">
+              Wanhee Lee<sup>*1</sup>, Klemen Kotar<sup>*1</sup>, Rahul Mysore Venkatesh<sup>*1</sup>,
+              Jared Watrous<sup>*1</sup>, Honglin Chen<sup>*2</sup>, Khai Loong Aw<sup>1</sup>,
+              Daniel L. K. Yamins<sup>1</sup>
+            </span>
+          </div>
+
+          <div class="publication-affiliations">
+            <p><sup>*</sup> These authors contributed equally to this work.</p>
+            <p>
+              <sup>1</sup>Stanford NeuroAI Lab, Stanford University, USA<br>
+              <sup>2</sup>OpenAI, USA<br>
+            </p>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <span class="link-block">
+                <a href="https://openreview.net/forum?id=NQq9JLMfNN" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <span class="link-block">
+                <a href="https://github.com/lee-wanhee/3WM" class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                  <span>Code</span>
+                  </a>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- teaser with ./static/images/teaser_v5.png -->
+<section class="hero is-light is-small">
+  <div class="hero-body" style="padding-bottom: 0.5rem">
+    <div class="container">
+      <div class="columns is centered">
+        <div class="column has-text-centered">
+          <img src="./static/images/paper_figures/shape_fig.jpg" alt="Flexible geometric reasoning with 3WM" width="75%">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Sequence design, pointer content representation, flow intermediate. -->
+
+<section class="section" style="padding: 0.5rem 0.5rem;">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-left">
+      <div class="column is-full">
+
+        <h1 class="title is-5 mt-3 mb-3">A Foundation Model For 3D Understanding</h1>
+
+        <div class="content">
+Understanding 3D scenes requires flexible combinations of visual reasoning tasks — depth estimation, novel view synthesis, and object manipulation. Existing approaches address each in isolation and cannot share a common representation across tasks.
+In this work, we present <b>3WM</b>, a physical world model for unified 3D understanding and interaction, formulated as a probabilistic graphical model in which nodes represent multimodal scene elements such as RGB, optical flow, and camera pose. Diverse 3D tasks emerge from different inference pathways through the graph, zero-shot and without task-specific training.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding: 0.5rem 0.5rem;">
+  <div class="container is-max-desktop">
+    <!-- Architecture -->
+    <div class="columns is-centered">
+      <div class="column">
+        <div class="content">
+          <h1 class="title is-5 mt-3 mb-3">3WM: A Probabilistic Graphical Model for 3D Understanding</h1>
+          <div style="text-align: center;">
+            <img src="./static/images/paper_figures/3wm_model.png" alt="3WM Architecture" width="125%" style="margin-bottom: 1rem;">
+          </div>
+          <p>
+            <b>Local Random Access Sequence Modeling makes the PGM tractable.</b>
+We treat visual data as nodes in a probabilistic graphical model (PGM), but learning such a PGM directly is intractable. To make it practical and scalable, we implement it as a GPT-style next-token predictor through three key components: (a) a <b>local quantizer</b> — a small convolutional autoencoder that produces patch codes with strict patch independence; (b) a <b>pointer-content representation</b> that interleaves pointer and value tokens, letting the model condition on, query, and update arbitrary spatial regions in any order; and (c) an LLM-like autoregressive transformer trained on random traversals of the graph. Together, these let us phrase a wide range of 3D tasks as prompts, without task-specific heads, losses, or datasets, while keeping precise patch-level control.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding: 0.5rem 0.5rem;">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column">
+        <div class="content">
+          <h1 class="title is-5 mt-3 mb-3">Flexible Inference Pathways</h1>
+          <div style="text-align: center;">
+            <img src="./static/images/paper_figures/optical_flow_fig.png" alt="Flexible Inference Pathways" style="margin-bottom: 1rem;">
+          </div>
+          <p>
+            <b>Optical flow as a control surface.</b>
+Optical-flow patches serve as a control mechanism within the graphical model, where flow is an intermediate action space: each patch specifies <em>what moves</em> and <em>by how much</em> at that spatial location. With this flexible design, we realize several inference pathways over the same model:
+          </p>
+          <ul>
+            <li><b>Novel view synthesis</b>: RGB + dense flow → RGB</li>
+            <li><b>Localized edits</b>: RGB + sparse flow → dense flow</li>
+            <li><b>Depth from motion</b>: RGB + camera → flow</li>
+          </ul>
+          <p>
+            Each capability is a different conditional query over the same joint distribution.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  @media (min-width: 1024px) {
+    .floating-diagram {
+      position: absolute;
+      top: 15.5rem;
+      left: 50px;
+      width: 300px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      background: white;
+      padding: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+      z-index: 2;
+    }
+  }
+
+  @media (max-width: 1023px) {
+    .floating-diagram.desktop-only { display: none; }
+    .method-diagram-mobile {
+      display: block;
+      width: 100%;
+      margin-top: 0.5rem;
+      margin-bottom: 0.5rem;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      background: white;
+      padding: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+  }
+  @media (min-width: 1024px) {
+    .method-diagram-mobile { display: none; }
+  }
+</style>
+
+<section class="section" style="padding: 0.5rem 0.5rem; position: relative;">
+  <!-- Desktop: floating diagram in left margin -->
+  <img src="./static/images/optical flow method nvs.png" alt="NVS Method"
+    class="floating-diagram desktop-only">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column">
+        <div class="content">
+          <h1 class="title is-5 mt-3 mb-3">Application: Novel View Synthesis</h1>
+          <!-- Mobile: diagram below heading -->
+          <img src="./static/images/optical flow method nvs.png" alt="NVS Method"
+            class="method-diagram-mobile">
+          <p>
+            <b>Novel View Synthesis.</b>
+            3WM performs controllable novel view synthesis by conditioning on 2D optical-flow fields that encode how pixels move under a desired camera transformation.
+            We estimate depth with an off-the-shelf model, unproject into a 3D point cloud, apply the rigid camera transformation, reproject, and use the resulting flow as the conditioning. The model generates the novel view while preserving object identity and scene consistency across camera motions.
+          </p>
+          <img src="./static/images/paper_figures/nvs_fig.jpg" alt="Novel View Synthesis Results">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<section class="section" style="padding: 0.5rem 0.5rem; position: relative;">
+  <!-- Desktop: floating diagram in left margin -->
+  <img src="./static/images/optical flow method object motion.png" alt="Object Motion Method"
+    class="floating-diagram desktop-only">
+  <div class="container is-max-desktop">
+    <section class="columns is-centered">
+      <div class="column">
+        <div class="content">
+          <h1 class="title is-5 mt-3 mb-3">Application: 3D Object Manipulation</h1>
+          <!-- Mobile: diagram below heading -->
+          <img src="./static/images/optical flow method object motion.png" alt="Object Motion Method"
+            class="method-diagram-mobile">
+          <p>
+            <b>3D Object Manipulation.</b>
+            3WM performs 3D object translation and rotation while preserving the background.
+            We construct a flow field where the flow on the object surface encodes the 3D transformation and the background flow is set to zero, using SegmentAnything to isolate the object mask. The same pathway supports sparse-to-dense flow completion, so a sparse motion prompt can be turned into a dense object-motion flow and applied to generate the edited image.
+          </p>
+          <img src="./static/images/paper_figures/object_motion_fig.jpg" alt="3D Object Manipulation Results" />
+        </div>
+      </div>
+    </section>
+</section>
+
+<section class="section" style="padding: 0.5rem 0.5rem; position: relative;">
+  <!-- Desktop: floating diagram in left margin -->
+  <img src="./static/images/optical flow method depth estimation.png" alt="Depth Estimation Method"
+    class="floating-diagram desktop-only">
+  <div class="container is-max-desktop">
+    <section class="columns is-centered">
+      <div class="column">
+        <div class="content">
+          <h1 class="title is-5 mt-3 mb-3">Application: Self-Supervised Depth Estimation</h1>
+          <!-- Mobile: diagram below heading -->
+          <img src="./static/images/optical flow method depth estimation.png" alt="Depth Estimation Method"
+            class="method-diagram-mobile">
+          <p>
+            <b>Self-Supervised Depth Estimation.</b>
+            3WM estimates depth by prompting the camera-conditioned flow pathway: given an in-plane camera translation, the model predicts the induced optical flow, and depth follows from <em>D</em> ∝ 1/|<em>F</em>|.
+            A simple downward camera translation is sufficient, and performance can be further improved by aggregating over multiple seeds. This approach learns depth cues from optical flow without any depth supervision during training.
+          </p>
+          <img src="./static/images/paper_figures/depth_fig.jpg" alt="Depth Estimation Results">
+        </div>
+      </div>
+    </section>
+</section>
+
+
+
+<!-- 
+            <br><b>D. Sequence Design With Optical Flow:</b> We design sequences of tokens that contain optical flow
+            intermediates, to
+            provide robust control over the generation. We train two models: LRAS<sub>rgb</sub>, which is conditioned on a
+            source RGB
+            image and an optical flow describing the desired transformation to predict the next frame, and
+            LRAS<sub>flow</sub>,
+            which is
+            conditioned on a source RGB image to predict a plausible optical flow field. -->
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <p>
+        This website is licensed under a <a rel="license"
+                                                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+        Commons Attribution-ShareAlike 4.0 International License</a>.
+      </p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
