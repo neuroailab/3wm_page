@@ -40,14 +40,22 @@
       img { max-width: 100%; height: auto; }
       .publication-venue-badge {
         display: inline-block;
-        padding: 0.25em 0.9em;
-        margin-bottom: 1rem;
+        padding: 0.35em 1.1em;
+        margin-bottom: 1.25rem;
         border-radius: 999px;
-        background: #eef1f6;
-        color: #4a5568;
-        font-size: 0.95rem;
-        font-weight: 600;
-        letter-spacing: 0.04em;
+        background: #1565c0;
+        color: #ffffff;
+        font-size: 1.15rem;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        box-shadow: 0 3px 10px rgba(21, 101, 192, 0.3);
+      }
+      @media (max-width: 768px) {
+        .publication-venue-badge {
+          font-size: 1.15rem;
+          padding: 0.4em 1.2em;
+          margin-bottom: 1rem;
+        }
       }
       @media (max-width: 768px) {
         .publication-title.is-1 {
